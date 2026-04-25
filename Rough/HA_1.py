@@ -1,9 +1,8 @@
 import requests
 
 # ====== CONFIG ======
-HA_URL =  "http://[2406:7400:111:6562:ebf5:1dfa:8ef5:1797]:8123"         # Replace with your Pi's IP
-HA_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIzOGIyYzQ3M2UxMmE0Y2U2ODY2ZTUzMWM2YjM5MDg4YSIsImlhdCI6MTc3NzAzNTY4MiwiZXhwIjoyMDkyMzk1NjgyfQ.B-BwGAY0WtEoe547UQgZ9pSImmSU_tAfHIewZpuXUqk"                    # Replace with your Long-Lived Token
-ENTITY_ID = "light.smart_bulb_12_5w"         # Replace with your bulb's entity ID
+HA_URL =  ""         # Replace with your Pi's IP
+HA_TOKEN = ""
 # ====================
 
 HEADERS = {
