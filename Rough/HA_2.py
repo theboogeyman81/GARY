@@ -24,7 +24,7 @@ CAMERA_INDEX = int(os.getenv('CAMERA_INDEX', '0'))
 HEADERS = {
     "Authorization": f"Bearer {HA_TOKEN}",
     "Content-Type": "application/json",
-}
+} 
 
 
 def check_bulb_status():
